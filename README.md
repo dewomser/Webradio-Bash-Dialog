@@ -8,7 +8,8 @@
 2. Es wird Kdialog und mpg123 benötigt 
 3. Es werden in dem Ordner in dem das Script liegt beim Start 2 Dateien angelegt
 4. Konfiguration im oberen Teil des Scripts (gekennzeichneter Bereich)
-
+### KDE-Radio wurde von KI überarbeitet
+Stabiler. radio_grok.sh
 ### Radio radiox2.sh braucht Software:
 * kdialog Version 19.12.3 
 * mpg123 Version 1.25.13  
